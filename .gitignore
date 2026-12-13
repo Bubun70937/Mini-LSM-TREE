@@ -1,0 +1,23 @@
+# Compiled binaries and object files
+*.exe
+*.o
+*.obj
+*.out
+*.a
+*.dll
+*.pdb
+
+# Build directories
+build/
+cmake-build-*/
+
+# Runtime database files (WAL, SSTables, Manifest)
+data/
+*.wal
+*.sst
+*.tmp
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
